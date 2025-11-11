@@ -1,0 +1,1346 @@
+[
+    {
+        "timestamp": "2025-11-01T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.023,
+        "voltage": 217.3,
+        "watt": 5.1
+    },
+    {
+        "timestamp": "2025-11-01T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.611,
+        "voltage": 221.1,
+        "watt": 143.6
+    },
+    {
+        "timestamp": "2025-11-01T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 219.6,
+        "watt": 4.5
+    },
+    {
+        "timestamp": "2025-11-01T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.701,
+        "voltage": 223.3,
+        "watt": 145.6
+    },
+    {
+        "timestamp": "2025-11-01T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 222.4,
+        "watt": 5.0
+    },
+    {
+        "timestamp": "2025-11-01T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 222.3,
+        "watt": 5.5
+    },
+    {
+        "timestamp": "2025-11-01T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.748,
+        "voltage": 216.0,
+        "watt": 155.9
+    },
+    {
+        "timestamp": "2025-11-01T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.703,
+        "voltage": 216.6,
+        "watt": 142.4
+    },
+    {
+        "timestamp": "2025-11-01T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.28,
+        "voltage": 220.1,
+        "watt": 71.3
+    },
+    {
+        "timestamp": "2025-11-01T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.613,
+        "voltage": 223.9,
+        "watt": 140.3
+    },
+    {
+        "timestamp": "2025-11-01T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.303,
+        "voltage": 217.6,
+        "watt": 65.4
+    },
+    {
+        "timestamp": "2025-11-01T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.671,
+        "voltage": 217.0,
+        "watt": 162.5
+    },
+    {
+        "timestamp": "2025-11-01T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.344,
+        "voltage": 217.5,
+        "watt": 85.5
+    },
+    {
+        "timestamp": "2025-11-01T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.674,
+        "voltage": 216.3,
+        "watt": 154.9
+    },
+    {
+        "timestamp": "2025-11-01T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.724,
+        "voltage": 216.3,
+        "watt": 152.4
+    },
+    {
+        "timestamp": "2025-11-01T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.47,
+        "voltage": 221.5,
+        "watt": 98.9
+    },
+    {
+        "timestamp": "2025-11-01T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.76,
+        "voltage": 220.4,
+        "watt": 156.9
+    },
+    {
+        "timestamp": "2025-11-01T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.356,
+        "voltage": 216.9,
+        "watt": 90.8
+    },
+    {
+        "timestamp": "2025-11-01T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.631,
+        "voltage": 216.2,
+        "watt": 163.6
+    },
+    {
+        "timestamp": "2025-11-01T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.385,
+        "voltage": 218.8,
+        "watt": 91.0
+    },
+    {
+        "timestamp": "2025-11-01T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.688,
+        "voltage": 220.3,
+        "watt": 160.0
+    },
+    {
+        "timestamp": "2025-11-01T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 219.2,
+        "watt": 5.6
+    },
+    {
+        "timestamp": "2025-11-01T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.685,
+        "voltage": 219.0,
+        "watt": 158.8
+    },
+    {
+        "timestamp": "2025-11-01T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 224.6,
+        "watt": 5.5
+    },
+    {
+        "timestamp": "2025-11-02T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 218.5,
+        "watt": 5.2
+    },
+    {
+        "timestamp": "2025-11-02T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.654,
+        "voltage": 223.7,
+        "watt": 140.3
+    },
+    {
+        "timestamp": "2025-11-02T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 221.4,
+        "watt": 5.4
+    },
+    {
+        "timestamp": "2025-11-02T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.689,
+        "voltage": 220.0,
+        "watt": 160.6
+    },
+    {
+        "timestamp": "2025-11-02T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 217.1,
+        "watt": 5.3
+    },
+    {
+        "timestamp": "2025-11-02T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 219.8,
+        "watt": 4.7
+    },
+    {
+        "timestamp": "2025-11-02T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.685,
+        "voltage": 216.6,
+        "watt": 154.7
+    },
+    {
+        "timestamp": "2025-11-02T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.742,
+        "voltage": 217.6,
+        "watt": 146.8
+    },
+    {
+        "timestamp": "2025-11-02T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.327,
+        "voltage": 222.6,
+        "watt": 79.0
+    },
+    {
+        "timestamp": "2025-11-02T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.746,
+        "voltage": 219.8,
+        "watt": 153.1
+    },
+    {
+        "timestamp": "2025-11-02T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.37,
+        "voltage": 219.4,
+        "watt": 76.8
+    },
+    {
+        "timestamp": "2025-11-02T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.74,
+        "voltage": 220.5,
+        "watt": 160.3
+    },
+    {
+        "timestamp": "2025-11-02T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.378,
+        "voltage": 216.5,
+        "watt": 92.3
+    },
+    {
+        "timestamp": "2025-11-02T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.721,
+        "voltage": 215.6,
+        "watt": 163.3
+    },
+    {
+        "timestamp": "2025-11-02T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.723,
+        "voltage": 219.5,
+        "watt": 167.6
+    },
+    {
+        "timestamp": "2025-11-02T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.421,
+        "voltage": 219.6,
+        "watt": 98.4
+    },
+    {
+        "timestamp": "2025-11-02T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.768,
+        "voltage": 223.8,
+        "watt": 144.1
+    },
+    {
+        "timestamp": "2025-11-02T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.41,
+        "voltage": 218.5,
+        "watt": 87.2
+    },
+    {
+        "timestamp": "2025-11-02T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.707,
+        "voltage": 223.2,
+        "watt": 143.5
+    },
+    {
+        "timestamp": "2025-11-02T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.406,
+        "voltage": 223.9,
+        "watt": 99.2
+    },
+    {
+        "timestamp": "2025-11-02T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.701,
+        "voltage": 220.6,
+        "watt": 136.7
+    },
+    {
+        "timestamp": "2025-11-02T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 219.6,
+        "watt": 5.2
+    },
+    {
+        "timestamp": "2025-11-02T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.729,
+        "voltage": 219.7,
+        "watt": 143.2
+    },
+    {
+        "timestamp": "2025-11-02T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 223.5,
+        "watt": 5.0
+    },
+    {
+        "timestamp": "2025-11-03T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 216.6,
+        "watt": 5.0
+    },
+    {
+        "timestamp": "2025-11-03T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.695,
+        "voltage": 218.4,
+        "watt": 146.8
+    },
+    {
+        "timestamp": "2025-11-03T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 219.0,
+        "watt": 4.9
+    },
+    {
+        "timestamp": "2025-11-03T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.651,
+        "voltage": 218.9,
+        "watt": 143.8
+    },
+    {
+        "timestamp": "2025-11-03T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 223.5,
+        "watt": 5.2
+    },
+    {
+        "timestamp": "2025-11-03T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 218.3,
+        "watt": 4.6
+    },
+    {
+        "timestamp": "2025-11-03T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.67,
+        "voltage": 220.4,
+        "watt": 163.6
+    },
+    {
+        "timestamp": "2025-11-03T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.691,
+        "voltage": 216.3,
+        "watt": 143.2
+    },
+    {
+        "timestamp": "2025-11-03T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.329,
+        "voltage": 219.4,
+        "watt": 68.3
+    },
+    {
+        "timestamp": "2025-11-03T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.619,
+        "voltage": 217.9,
+        "watt": 164.8
+    },
+    {
+        "timestamp": "2025-11-03T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.34,
+        "voltage": 223.9,
+        "watt": 84.6
+    },
+    {
+        "timestamp": "2025-11-03T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.652,
+        "voltage": 223.6,
+        "watt": 141.2
+    },
+    {
+        "timestamp": "2025-11-03T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.416,
+        "voltage": 220.2,
+        "watt": 94.8
+    },
+    {
+        "timestamp": "2025-11-03T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.77,
+        "voltage": 216.0,
+        "watt": 151.1
+    },
+    {
+        "timestamp": "2025-11-03T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.798,
+        "voltage": 215.5,
+        "watt": 174.8
+    },
+    {
+        "timestamp": "2025-11-03T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.472,
+        "voltage": 216.7,
+        "watt": 93.4
+    },
+    {
+        "timestamp": "2025-11-03T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.77,
+        "voltage": 219.9,
+        "watt": 141.7
+    },
+    {
+        "timestamp": "2025-11-03T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.448,
+        "voltage": 223.7,
+        "watt": 94.2
+    },
+    {
+        "timestamp": "2025-11-03T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.714,
+        "voltage": 218.7,
+        "watt": 169.1
+    },
+    {
+        "timestamp": "2025-11-03T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.446,
+        "voltage": 222.2,
+        "watt": 88.2
+    },
+    {
+        "timestamp": "2025-11-03T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.751,
+        "voltage": 222.3,
+        "watt": 141.1
+    },
+    {
+        "timestamp": "2025-11-03T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.023,
+        "voltage": 224.5,
+        "watt": 5.1
+    },
+    {
+        "timestamp": "2025-11-03T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.671,
+        "voltage": 220.1,
+        "watt": 140.5
+    },
+    {
+        "timestamp": "2025-11-03T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 221.2,
+        "watt": 5.5
+    },
+    {
+        "timestamp": "2025-11-04T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 223.9,
+        "watt": 5.5
+    },
+    {
+        "timestamp": "2025-11-04T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.619,
+        "voltage": 223.8,
+        "watt": 135.5
+    },
+    {
+        "timestamp": "2025-11-04T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 223.7,
+        "watt": 4.9
+    },
+    {
+        "timestamp": "2025-11-04T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.625,
+        "voltage": 215.5,
+        "watt": 162.0
+    },
+    {
+        "timestamp": "2025-11-04T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 223.6,
+        "watt": 5.7
+    },
+    {
+        "timestamp": "2025-11-04T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 221.8,
+        "watt": 4.7
+    },
+    {
+        "timestamp": "2025-11-04T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.656,
+        "voltage": 222.0,
+        "watt": 141.0
+    },
+    {
+        "timestamp": "2025-11-04T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.723,
+        "voltage": 217.9,
+        "watt": 172.7
+    },
+    {
+        "timestamp": "2025-11-04T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.339,
+        "voltage": 218.5,
+        "watt": 78.2
+    },
+    {
+        "timestamp": "2025-11-04T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.695,
+        "voltage": 221.3,
+        "watt": 137.5
+    },
+    {
+        "timestamp": "2025-11-04T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.396,
+        "voltage": 221.0,
+        "watt": 73.3
+    },
+    {
+        "timestamp": "2025-11-04T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.651,
+        "voltage": 222.9,
+        "watt": 167.6
+    },
+    {
+        "timestamp": "2025-11-04T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.415,
+        "voltage": 223.0,
+        "watt": 85.6
+    },
+    {
+        "timestamp": "2025-11-04T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.719,
+        "voltage": 218.8,
+        "watt": 149.3
+    },
+    {
+        "timestamp": "2025-11-04T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.786,
+        "voltage": 215.9,
+        "watt": 167.7
+    },
+    {
+        "timestamp": "2025-11-04T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.516,
+        "voltage": 220.8,
+        "watt": 92.9
+    },
+    {
+        "timestamp": "2025-11-04T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.683,
+        "voltage": 220.6,
+        "watt": 159.6
+    },
+    {
+        "timestamp": "2025-11-04T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.442,
+        "voltage": 223.2,
+        "watt": 94.7
+    },
+    {
+        "timestamp": "2025-11-04T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.692,
+        "voltage": 221.4,
+        "watt": 169.0
+    },
+    {
+        "timestamp": "2025-11-04T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.424,
+        "voltage": 223.3,
+        "watt": 97.7
+    },
+    {
+        "timestamp": "2025-11-04T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.635,
+        "voltage": 216.8,
+        "watt": 149.7
+    },
+    {
+        "timestamp": "2025-11-04T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.026,
+        "voltage": 223.2,
+        "watt": 5.9
+    },
+    {
+        "timestamp": "2025-11-04T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.648,
+        "voltage": 225.4,
+        "watt": 164.1
+    },
+    {
+        "timestamp": "2025-11-04T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 217.6,
+        "watt": 5.2
+    },
+    {
+        "timestamp": "2025-11-05T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 217.8,
+        "watt": 5.3
+    },
+    {
+        "timestamp": "2025-11-05T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.666,
+        "voltage": 222.2,
+        "watt": 157.7
+    },
+    {
+        "timestamp": "2025-11-05T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 220.4,
+        "watt": 5.5
+    },
+    {
+        "timestamp": "2025-11-05T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.661,
+        "voltage": 216.4,
+        "watt": 149.0
+    },
+    {
+        "timestamp": "2025-11-05T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 223.3,
+        "watt": 5.0
+    },
+    {
+        "timestamp": "2025-11-05T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 216.6,
+        "watt": 5.4
+    },
+    {
+        "timestamp": "2025-11-05T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.626,
+        "voltage": 219.3,
+        "watt": 159.7
+    },
+    {
+        "timestamp": "2025-11-05T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.711,
+        "voltage": 218.3,
+        "watt": 146.5
+    },
+    {
+        "timestamp": "2025-11-05T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.356,
+        "voltage": 220.5,
+        "watt": 78.5
+    },
+    {
+        "timestamp": "2025-11-05T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.642,
+        "voltage": 224.7,
+        "watt": 159.7
+    },
+    {
+        "timestamp": "2025-11-05T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.392,
+        "voltage": 222.9,
+        "watt": 85.4
+    },
+    {
+        "timestamp": "2025-11-05T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.735,
+        "voltage": 217.8,
+        "watt": 168.4
+    },
+    {
+        "timestamp": "2025-11-05T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.425,
+        "voltage": 222.4,
+        "watt": 89.1
+    },
+    {
+        "timestamp": "2025-11-05T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.777,
+        "voltage": 214.7,
+        "watt": 157.9
+    },
+    {
+        "timestamp": "2025-11-05T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.792,
+        "voltage": 218.3,
+        "watt": 161.9
+    },
+    {
+        "timestamp": "2025-11-05T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.469,
+        "voltage": 218.5,
+        "watt": 115.7
+    },
+    {
+        "timestamp": "2025-11-05T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.741,
+        "voltage": 220.2,
+        "watt": 171.4
+    },
+    {
+        "timestamp": "2025-11-05T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.465,
+        "voltage": 222.4,
+        "watt": 94.3
+    },
+    {
+        "timestamp": "2025-11-05T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.653,
+        "voltage": 216.6,
+        "watt": 172.1
+    },
+    {
+        "timestamp": "2025-11-05T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.499,
+        "voltage": 218.0,
+        "watt": 106.5
+    },
+    {
+        "timestamp": "2025-11-05T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.665,
+        "voltage": 220.2,
+        "watt": 169.2
+    },
+    {
+        "timestamp": "2025-11-05T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 224.3,
+        "watt": 5.4
+    },
+    {
+        "timestamp": "2025-11-05T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.748,
+        "voltage": 221.8,
+        "watt": 137.2
+    },
+    {
+        "timestamp": "2025-11-05T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 219.4,
+        "watt": 5.6
+    },
+    {
+        "timestamp": "2025-11-06T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 216.8,
+        "watt": 5.2
+    },
+    {
+        "timestamp": "2025-11-06T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.67,
+        "voltage": 217.3,
+        "watt": 143.4
+    },
+    {
+        "timestamp": "2025-11-06T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 221.2,
+        "watt": 5.0
+    },
+    {
+        "timestamp": "2025-11-06T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.722,
+        "voltage": 220.6,
+        "watt": 161.9
+    },
+    {
+        "timestamp": "2025-11-06T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.023,
+        "voltage": 223.2,
+        "watt": 5.3
+    },
+    {
+        "timestamp": "2025-11-06T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 224.4,
+        "watt": 5.1
+    },
+    {
+        "timestamp": "2025-11-06T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.707,
+        "voltage": 218.2,
+        "watt": 166.7
+    },
+    {
+        "timestamp": "2025-11-06T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.749,
+        "voltage": 219.8,
+        "watt": 160.6
+    },
+    {
+        "timestamp": "2025-11-06T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.424,
+        "voltage": 224.7,
+        "watt": 81.4
+    },
+    {
+        "timestamp": "2025-11-06T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.659,
+        "voltage": 222.4,
+        "watt": 156.9
+    },
+    {
+        "timestamp": "2025-11-06T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.393,
+        "voltage": 224.9,
+        "watt": 94.3
+    },
+    {
+        "timestamp": "2025-11-06T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.699,
+        "voltage": 217.8,
+        "watt": 165.2
+    },
+    {
+        "timestamp": "2025-11-06T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.459,
+        "voltage": 222.4,
+        "watt": 94.4
+    },
+    {
+        "timestamp": "2025-11-06T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.796,
+        "voltage": 216.5,
+        "watt": 160.9
+    },
+    {
+        "timestamp": "2025-11-06T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.78,
+        "voltage": 221.1,
+        "watt": 163.2
+    },
+    {
+        "timestamp": "2025-11-06T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.502,
+        "voltage": 217.3,
+        "watt": 102.0
+    },
+    {
+        "timestamp": "2025-11-06T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.773,
+        "voltage": 219.2,
+        "watt": 155.9
+    },
+    {
+        "timestamp": "2025-11-06T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.491,
+        "voltage": 221.1,
+        "watt": 97.8
+    },
+    {
+        "timestamp": "2025-11-06T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.716,
+        "voltage": 221.1,
+        "watt": 171.4
+    },
+    {
+        "timestamp": "2025-11-06T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.455,
+        "voltage": 220.3,
+        "watt": 101.0
+    },
+    {
+        "timestamp": "2025-11-06T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.637,
+        "voltage": 216.5,
+        "watt": 150.1
+    },
+    {
+        "timestamp": "2025-11-06T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.025,
+        "voltage": 223.7,
+        "watt": 6.0
+    },
+    {
+        "timestamp": "2025-11-06T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.755,
+        "voltage": 219.6,
+        "watt": 164.5
+    },
+    {
+        "timestamp": "2025-11-06T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.026,
+        "voltage": 218.9,
+        "watt": 5.5
+    },
+    {
+        "timestamp": "2025-11-07T00:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.024,
+        "voltage": 221.9,
+        "watt": 5.8
+    },
+    {
+        "timestamp": "2025-11-07T01:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.638,
+        "voltage": 223.1,
+        "watt": 160.9
+    },
+    {
+        "timestamp": "2025-11-07T02:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.022,
+        "voltage": 224.6,
+        "watt": 5.2
+    },
+    {
+        "timestamp": "2025-11-07T03:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.652,
+        "voltage": 216.7,
+        "watt": 139.9
+    },
+    {
+        "timestamp": "2025-11-07T04:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.026,
+        "voltage": 223.4,
+        "watt": 5.7
+    },
+    {
+        "timestamp": "2025-11-07T05:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.026,
+        "voltage": 221.8,
+        "watt": 5.1
+    },
+    {
+        "timestamp": "2025-11-07T06:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.763,
+        "voltage": 222.9,
+        "watt": 152.9
+    },
+    {
+        "timestamp": "2025-11-07T07:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.721,
+        "voltage": 217.9,
+        "watt": 162.4
+    },
+    {
+        "timestamp": "2025-11-07T08:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.363,
+        "voltage": 216.1,
+        "watt": 85.8
+    },
+    {
+        "timestamp": "2025-11-07T09:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.719,
+        "voltage": 220.4,
+        "watt": 139.5
+    },
+    {
+        "timestamp": "2025-11-07T10:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.398,
+        "voltage": 218.6,
+        "watt": 93.7
+    },
+    {
+        "timestamp": "2025-11-07T11:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.691,
+        "voltage": 218.1,
+        "watt": 162.0
+    },
+    {
+        "timestamp": "2025-11-07T12:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.42,
+        "voltage": 216.7,
+        "watt": 101.7
+    },
+    {
+        "timestamp": "2025-11-07T13:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.68,
+        "voltage": 216.3,
+        "watt": 163.9
+    },
+    {
+        "timestamp": "2025-11-07T14:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.799,
+        "voltage": 217.6,
+        "watt": 182.5
+    },
+    {
+        "timestamp": "2025-11-07T15:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.505,
+        "voltage": 220.7,
+        "watt": 124.0
+    },
+    {
+        "timestamp": "2025-11-07T16:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.765,
+        "voltage": 216.6,
+        "watt": 151.2
+    },
+    {
+        "timestamp": "2025-11-07T17:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.462,
+        "voltage": 225.1,
+        "watt": 94.1
+    },
+    {
+        "timestamp": "2025-11-07T18:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.735,
+        "voltage": 223.0,
+        "watt": 151.2
+    },
+    {
+        "timestamp": "2025-11-07T19:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.465,
+        "voltage": 220.2,
+        "watt": 102.1
+    },
+    {
+        "timestamp": "2025-11-07T20:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.691,
+        "voltage": 216.7,
+        "watt": 159.2
+    },
+    {
+        "timestamp": "2025-11-07T21:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.026,
+        "voltage": 218.7,
+        "watt": 6.4
+    },
+    {
+        "timestamp": "2025-11-07T22:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.657,
+        "voltage": 221.8,
+        "watt": 162.2
+    },
+    {
+        "timestamp": "2025-11-07T23:00:00",
+        "connected": true,
+        "power_on": true,
+        "current": 0.027,
+        "voltage": 216.9,
+        "watt": 5.6
+    }
+]
